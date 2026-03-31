@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Workzy</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="3swordStyle.css">
+</head>
+
+<body>
+
+<header>
+  <img src="Header-removebg.png">
+</header>
+
+<div class="controls">
+  <select id="service">
+    <option value="">Select Service</option>
+    <option>Labourer</option>
+    <option>Plumber</option>
+    <option>Electrician</option>
+    <option>Carpenter</option>
+    <option>Painter</option>
+    <option>Truck Driver</option>
+  </select>
+
+  <select id="area">
+    <option value="">Select Area</option>
+    <option>Narela</option>
+    <option>Borgadh</option>
+    <option>Sonipat</option>
+    <option>Kundali</option>
+    <option>Bawana</option>
+  </select>
+
+  <button onclick="findWorkers()">Find Workers</button>
+</div>
+
+<div id="results"></div>
+
+<script src="scriptA124.js"></script>
+</body>
+</html>

@@ -1,0 +1,163 @@
+* {
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: linear-gradient(135deg, #e0f2fe, #f8fafc);
+  color: #111;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 25px 10px;
+}
+
+header img {
+  width: 230px;
+  max-width: 90%;
+}
+
+/* CONTROLS */
+.controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 25px;
+}
+
+.controls select,
+.controls button {
+  width: 320px;
+  max-width: 90%;
+  padding: 14px;
+  border-radius: 12px;
+  font-size: 14px;
+}
+
+/* SELECT */
+.controls select {
+  border: 1px solid #93c5fd;
+}
+
+/* BUTTON */
+.controls button {
+  border: none;
+  background: #3b82f6;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.controls button:hover {
+  background: #1d4ed8;
+  transform: scale(1.04);
+}
+
+/* RESULTS */
+#results {
+  padding: 10px;
+}
+
+/* 🔥 WORKER CARD WITH AUTO ANIMATION */
+.worker {
+  background: #ffffff;
+  max-width: 400px;
+  margin: 18px auto;
+  padding: 18px;
+  border-radius: 18px;
+
+  border: 1px solid #e0e7ff;
+  box-shadow: 0 12px 30px rgba(59,130,246,0.08);
+
+  /* 🔥 animation */
+  animation: fadeUp 0.5s ease;
+}
+
+/* 🔥 KEYFRAMES */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* HOVER */
+.worker:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 18px 40px rgba(59,130,246,0.15);
+  transition: 0.3s;
+}
+
+/* TEXT */
+.worker b {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.worker p {
+  margin: 6px 0;
+  font-size: 14px;
+  color: #374151;
+}
+
+/* PRICE */
+.price {
+  color: #16a34a;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* BOOK BUTTON */
+.worker button {
+  width: 100%;
+  padding: 13px;
+  margin-top: 12px;
+  border-radius: 12px;
+
+  background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+  color: white;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+
+  transition: 0.25s;
+}
+
+.worker button:hover {
+  transform: scale(1.04);
+}
+
+/* MOBILE */
+@media (max-width: 500px) {
+  .controls select,
+  .controls button {
+    width: 90%;
+  }
+
+  .worker {
+    width: 92%;
+  }
+}
+/* 🔴 BUSY BUTTON (disabled state) */
+.worker button:disabled {
+  background: #9ca3af;   /* grey */
+  cursor: not-allowed;
+  transform: none;
+  opacity: 0.7;
+}
+
+/* hover effect remove for disabled */
+.worker button:disabled:hover {
+  transform: none;
+  background: #9ca3af;
+}
